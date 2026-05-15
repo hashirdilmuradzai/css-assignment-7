@@ -1,0 +1,36 @@
+body {
+  background-color: #ffdab9;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.title {
+  text-align: center;
+  color: #ffa500;
+}
+
+.para {
+  text-align: center;
+  color: #880082;
+  font-weight: 600;
+}
+
+.appoint-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.appoint-table thead tr {
+  background-color: #9acd32;
+}
+
+.appoint-table td,
+.appoint-table th {
+  border: 1px solid #89ad81;
+}
+
+.para2 {
+  text-align: center;
+  color: #2b820c;
+  font-weight: 600;
+}
