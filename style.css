@@ -1,6 +1,6 @@
 body {
   background-color: #ffdab9;
-  font-family: "Courier New", Courier, monospace;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 
 .title {
@@ -11,13 +11,16 @@ body {
 .para {
   text-align: center;
   color: #880082;
-  font-weight: 600;
+  font-size: 22px;
 }
 
 .appoint-table {
   width: 100%;
   border-collapse: collapse;
   text-align: center;
+  max-width: 80%;
+  margin: 0 auto;
+  font-size: 18px;
 }
 
 .appoint-table thead tr {
@@ -27,10 +30,11 @@ body {
 .appoint-table td,
 .appoint-table th {
   border: 1px solid #89ad81;
+  padding: 10px;
 }
 
 .para2 {
   text-align: center;
   color: #2b820c;
-  font-weight: 600;
+  font-size: 22px;
 }
